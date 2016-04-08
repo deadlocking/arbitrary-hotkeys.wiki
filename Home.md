@@ -1,3 +1,5 @@
 Arbitrary Hotkeys wiki
 ======================
-![demonstration_arbitrary-hotkeys](../wiki/assets/images/demonstration.gif)
+
+### Resources on this Wiki
+* [Demonstration of Arbitrary Hotkeys (GIF)](./assets/images/demonstration.gif)
